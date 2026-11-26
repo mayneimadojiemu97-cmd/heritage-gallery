@@ -1,0 +1,92 @@
+{
+ "portrait-red-shawl": {
+  "framed": [
+   1400,
+   1178
+  ],
+  "canvas": [
+   1243,
+   1048
+  ]
+ },
+ "magnolia-study": {
+  "framed": [
+   1400,
+   1074
+  ],
+  "canvas": [
+   1278,
+   941
+  ]
+ },
+ "hydrangea-study": {
+  "framed": [
+   1000,
+   1355
+  ],
+  "canvas": [
+   808,
+   1098
+  ]
+ },
+ "lily-study": {
+  "framed": [
+   1027,
+   1316
+  ],
+  "canvas": [
+   879,
+   1128
+  ]
+ },
+ "villa-landscape": {
+  "framed": [
+   1400,
+   858
+  ],
+  "canvas": [
+   1449,
+   848
+  ]
+ },
+ "river-landscape": {
+  "framed": [
+   1400,
+   981
+  ],
+  "canvas": [
+   1328,
+   876
+  ]
+ },
+ "peony-still-life": {
+  "framed": [
+   1400,
+   776
+  ],
+  "canvas": [
+   1528,
+   841
+  ]
+ },
+ "pastoral-landscape": {
+  "framed": [
+   1400,
+   1088
+  ],
+  "canvas": [
+   1265,
+   926
+  ]
+ },
+ "woodland-path": {
+  "framed": [
+   1068,
+   1316
+  ],
+  "canvas": [
+   856,
+   900
+  ]
+ }
+}
